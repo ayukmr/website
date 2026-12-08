@@ -2,10 +2,10 @@ html {
   cursor: url('/assets/cursor/default.svg') 2 2, default;
 }
 
-a[href], area[href], button, select, summary, input:is([type="button"], [type="submit"], [type="reset"], [type="image"], [type="checkbox"], [type="radio"], [type="range"], [type="color"], [type="file"]) {
+a[href], area[href], button, select, summary, input:is([type='button'], [type='submit'], [type='reset'], [type='image'], [type='checkbox'], [type='radio'], [type='range'], [type='color'], [type='file']) {
   cursor: url('/assets/cursor/pointer.svg') 8 2, pointer;
 }
 
-p, li, blockquote, pre, h1, h2, h3, h4, h5, h6, td, th, input:not([type]), input:is([type="text"], [type="search"], [type="email"], [type="password"], [type="tel"], [type="url"], [type="number"]), textarea, [contenteditable]:not([contenteditable="false"]) {
+p, li, blockquote, pre, h1, h2, h3, h4, h5, h6, td, th, input:not([type]), input:is([type='text'], [type='search'], [type='email'], [type='password'], [type='tel'], [type='url'], [type='number']), textarea, [contenteditable]:not([contenteditable='false']) {
   cursor: url('/assets/cursor/text.svg') 6 12.5, text;
 }

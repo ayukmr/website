@@ -11,13 +11,13 @@ a:has(.icon) {
 
 @media (prefers-color-scheme: dark) {
   .icon-globe {
-    content: url("/assets/icons/globe-dark.png");
+    content: url('/assets/icons/globe-dark.png');
   }
   .icon-download {
-    content: url("/assets/icons/download-dark.png");
+    content: url('/assets/icons/download-dark.png');
   }
   .icon-github {
-    content: url("/assets/icons/github2-dark.png");
+    content: url('/assets/icons/github2-dark.png');
   }
 }
 
